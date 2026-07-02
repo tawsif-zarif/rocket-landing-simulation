@@ -1,0 +1,40 @@
+Test 5a:
+Controller gain: 1000
+Intercept: 0 m/s
+The lander indeed runs out of fuel before landing. 
+Between 40 to 120 seconds, the controller does not accelerate, and maintains itself approximately at the velocity specified.
+Landing Velocity is -0.00098956, Criteria 1 Passed!
+Fuel left is 0.15784, Criteria 2 Passed!
+Max acceleration is 21.8571, Criteria 3 Passed!
+Test 5b:
+Landing Velocity is -1.1331, Criteria 1 Passed!
+Fuel left is 502.6715, Criteria 2 Passed!
+Max acceleration is 21.7943, Criteria 3 Passed!
+This was for intercept of -1
+Landing Velocity is -2.3012, Criteria 1 Failed.
+Fuel left is 566.2671, Criteria 2 Passed!
+Max acceleration is 21.7349, Criteria 3 Passed!
+This was for intercept of -2
+
+Since intercept of -1 saves significantly more fuel, we should try this one.
+
+Now lets do the robustness tests. 
+For initial height = 2900m and initial velocity = -310m/s
+Landing Velocity is -1.1364, Criteria 1 Passed!
+Fuel left is 493.3586, Criteria 2 Passed!
+Max acceleration is 25.7098, Criteria 3 Passed!
+
+For initial height = 3100m, initial velocity = -290m/s
+Landing Velocity is -1.1373, Criteria 1 Passed!
+Fuel left is 505.7715, Criteria 2 Passed!
+Max acceleration is 48.8333, Criteria 3 Passed!
+
+So our model is robust.
+
+Build 7
+We are now testing using PWL function to find the target velocity.
+Landing Velocity is -1.0616, Criteria 1 Passed!
+Fuel left is 300.7868, Criteria 2 Passed!
+Max acceleration is 27.9752, Criteria 3 Passed!
+
+This use more fuel than the Build 6 so maybe isn't as ideal, but there may be another PWL function which works better.

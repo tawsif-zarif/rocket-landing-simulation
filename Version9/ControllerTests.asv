@@ -1,0 +1,16 @@
+Test 5a:
+Controller gain: 1000
+Intercept: 0 m/s
+The lander indeed runs out of fuel before landing. 
+Between 40 to 120 seconds, the controller does not accelerate, and maintains itself approximately at the velocity specified.
+Landing Velocity is -0.00098956, Criteria 1 Passed!
+Fuel left is 0.15784, Criteria 2 Passed!
+Max acceleration is 21.8571, Criteria 3 Passed!
+Test 5b:
+Landing Velocity is -1.1331, Criteria 1 Passed!
+Fuel left is 502.6715, Criteria 2 Passed!
+Max acceleration is 21.7943, Criteria 3 Passed!
+This was for intercept of -1
+Landing Velocity is -2.3012, Criteria 1 Failed.
+Fuel left is 566.2671, Criteria 2 Passed!
+Max acceleration is 21.7349, Criteria 3 Passed!
